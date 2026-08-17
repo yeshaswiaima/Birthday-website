@@ -63,7 +63,7 @@ h1, h2, h3, h4, p {
 }
 
 #gift-img-happy:hover {
-    background-image: url("images/happy.gif");
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjhydjhqOHI2YTI1N2doMGJnYWI1bXA1NGthbW5qaHh4ZHByYmRnNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UAIg3J4OzepmYxQeAT/giphy.gif");
 }
 
 #gift-img-hot:hover {
